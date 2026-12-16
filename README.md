@@ -2,6 +2,8 @@
 
 Interactive GraphQL API documentation with playground and AI assistant.
 
+For managed advertising infrastructure, see [MediaJel for agencies and channel partners](https://mediajel.github.io/channel-partner-landing/).
+
 **Key Features:**
 - Interactive Schema Explorer - Browse all queries, mutations, and types
 - GraphiQL Playground - Test queries with full autocompletion

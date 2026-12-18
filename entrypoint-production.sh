@@ -1,4 +1,5 @@
 #!/bin/sh
+# Rebuild trigger: refresh AWS credentials after access key rotation (2026-12-18).
 set -e
 
 # Runtime injection of NEXT_PUBLIC_GQL_ENDPOINT

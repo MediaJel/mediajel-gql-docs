@@ -409,8 +409,9 @@ yarn dev
 A Knowledge Base synced from Notion to OpenAI, kept for reference.
 
 > **Note**: the chat no longer reads this. It answers from the generated schema
-> context (`src/lib/schema-context-builder.ts`) instead, and the sync job still
-> targets OpenAI's Assistants API, which OpenAI retired in Aug 2026.
+> context (`src/lib/schema-context-builder.ts`) instead. The scheduled sync was
+> removed because it targets OpenAI's Assistants API, which OpenAI retired in
+> Aug 2026. `yarn sync:knowledge` still exists but fails at the assistant step.
 
 ### How It Works
 
@@ -621,8 +622,8 @@ kill -9 <PID>
 | `LLM_MODEL` | No | Chat model (default `gpt-4o`) |
 | `LLM_PICKER_MODEL` | No | Cheaper model for operation routing |
 | `OPENAI_API_KEY` | Yes | Fallback when no `LLM_*` override is set |
-| `OPENAI_ASSISTANT_ID` | No | Knowledge-sync cronjob only |
-| `OPENAI_VECTOR_STORE_ID` | No | Knowledge-sync cronjob only |
+| `OPENAI_ASSISTANT_ID` | No | Manual `yarn sync:knowledge` only |
+| `OPENAI_VECTOR_STORE_ID` | No | Manual `yarn sync:knowledge` only |
 | `NEXT_PUBLIC_GQL_ENDPOINT` | Yes | GraphQL API endpoint for target environment |
 | `CREATIVE_BUCKET_NAME` | Yes | S3 bucket name (`mj-creatives` for dojo, `mj-creatives-production` for prod) |
 | `CREATIVE_BUCKET_REGION` | Yes | AWS region (e.g., `us-east-1`) |
